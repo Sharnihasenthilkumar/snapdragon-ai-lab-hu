@@ -1,0 +1,11 @@
+2026-12-20 09:00:01 | INFO | lab_init | Learning hub started in sample mode
+2026-12-20 09:02:14 | INFO | auth_sim | Guest educational view opened (no password collected)
+2026-12-20 09:05:33 | INFO | dns_demo | Simulated lookup for example.edu completed
+2026-12-20 09:08:45 | WARN | sensor_sim | Sample node SIM-NODE-03 reached 76.4 C threshold
+2026-12-20 09:11:10 | INFO | csv_parser | Loaded sample_sensor_data.csv for validation
+2026-12-20 09:12:02 | WARN | csv_parser | Rejected non-numeric temperature on line 11
+2026-12-20 09:14:27 | ERROR | csv_parser | Out-of-range simulated value detected (195.0 C)
+2026-12-20 09:18:55 | INFO | report_gen | Saved JSON preview for local dashboard
+2026-12-20 09:20:00 | DEBUG | lab_init | Unsupported log level for validation test
+This line is intentionally malformed without pipe separators
+2026-12-20 09:25:19 | INFO | lab_cleanup | Sample session finished safely

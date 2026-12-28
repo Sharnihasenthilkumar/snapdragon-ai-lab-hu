@@ -1,0 +1,14 @@
+# Snapdragon AI Lab - Challenge #81
+# Python 3.9+ standard library ONLY is required for this project.
+# No external PyPI packages need to be installed via pip.
+#
+# Standard modules used:
+# - argparse
+# - collections
+# - csv
+# - datetime
+# - json
+# - pathlib
+# - statistics
+# - sys
+# - unittest

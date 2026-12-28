@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snapdragon AI Lab | Computing &amp; Digital Safety Learning Hub</title>
+  <meta
+    name="description"
+    content="Educational web application for Qualcomm's Snapdragon AI Lab Build &amp; Present Challenge 2026 (Challenge #81), covering computing fundamentals, digital safety, networking, and Python automation."
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Snapdragon AI Lab Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+            <rect x="9" y="9" width="6" height="6" rx="1"></rect>
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Snapdragon AI Lab</strong>
+          <small>Challenge #81 &bull; Qualcomm</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#computing" class="nav-link">Computing</a>
+        <a href="#safety" class="nav-link">Digital Safety</a>
+        <a href="#networking" class="nav-link">Networking</a>
+        <a href="#python-lab" class="nav-link">Python Lab</a>
+        <a href="#progress" class="nav-link">Progress</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME DASHBOARD ==================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="challenge-pill">
+            <span class="dot" aria-hidden="true"></span>
+            Qualcomm &bull; Build &amp; Present Challenge 2026 &bull; Challenge #81
+          </div>
+
+          <h1 class="hero-title">
+            Snapdragon AI Lab
+            <span class="accent-line">Computing &amp; Digital Safety Learning Hub</span>
+          </h1>
+
+          <p class="hero-description">
+            An interactive, beginner-friendly educational web app created under
+            <strong>Domain 3 &ndash; Emerging Technologies</strong>. Explore computer hardware,
+            digital safety habits, core networking concepts, and a safe Python automation lab
+            powered by simulated sample data.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#computing" class="btn btn-primary">Start Learning</a>
+            <a href="#python-lab" class="btn btn-secondary">Open Python Lab</a>
+            <a href="#progress" class="btn btn-ghost">View Progress Tracker</a>
+          </div>
+
+          <div class="tech-stack-row" aria-label="Technologies used">
+            <span class="stack-badge">HTML5</span>
+            <span class="stack-badge">CSS3</span>
+            <span class="stack-badge">JavaScript</span>
+            <span class="stack-badge">Python 3</span>
+            <span class="stack-badge">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <aside class="hero-dashboard-card" aria-label="Project dashboard summary">
+          <div class="dash-card-header">
+            <span class="dash-card-title">Challenge Overview</span>
+            <span class="status-tag">Sample Mode</span>
+          </div>
+
+          <div class="dash-meta-grid">
+            <div class="dash-meta-item">
+              <span class="meta-label">Program</span>
+              <span class="meta-value">Qualcomm Snapdragon AI Lab</span>
+            </div>
+            <div class="dash-meta-item">
+              <span class="meta-label">Challenge</span>
+              <span class="meta-value">#81 &bull; Domain 3</span>
+            </div>
+            <div class="dash-meta-item">
+              <span class="meta-label">Duration</span>
+              <span class="meta-value">3-Week Learning Build</span>
+            </div>
+            <div class="dash-meta-item">
+              <span class="meta-label">Tracked Progress</span>
+              <span class="meta-value accent-text" id="heroProgressText">0 / 15 items</span>
+            </div>
+          </div>
+
+          <div class="mini-progress-wrap" aria-hidden="true">
+            <div class="mini-progress-bar" id="heroProgressBar" style="width: 0%;"></div>
+          </div>
+          <p class="dash-note">
+            <strong>Transparency note:</strong> All progress items start unchecked, all sensor/log
+            readings are simulated sample data, and no Snapdragon hardware benchmarking is claimed
+            by this project.
+          </p>
+        </aside>
+      </div>
+
+      <!-- Three Weekly Milestone Cards -->
+      <div class="container milestones-strip" aria-label="Three weekly learning milestones">
+        <a href="#progress" class="milestone-card">
+          <div class="milestone-top">
+            <span class="week-chip">Week 1</span>
+            <span class="milestone-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+          <h3>Foundations &amp; Safety</h3>
+          <p>Baseline setup, approved tools, hardware &amp; OS concepts, command-line practice, and project log.</p>
+          <span class="milestone-count" id="heroWeek1Count">0 / 5 checked</span>
+        </a>
+
+        <a href="#progress" class="milestone-card">
+          <div class="milestone-top">
+            <span class="week-chip">Week 2</span>
+            <span class="milestone-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+          <h3>Networking Essentials</h3>
+          <p>IP addresses, DNS, ports, HTTP/HTTPS, client-server diagram, simulator notes, and worksheet.</p>
+          <span class="milestone-count" id="heroWeek2Count">0 / 5 checked</span>
+        </a>
+
+        <a href="#progress" class="milestone-card">
+          <div class="milestone-top">
+            <span class="week-chip">Week 3</span>
+            <span class="milestone-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+          <h3>Python Automation</h3>
+          <p>Python scripting, sample CSV/log parsing, input validation, error handling, and README docs.</p>
+          <span class="milestone-count" id="heroWeek3Count">0 / 5 checked</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== 2. COMPUTING FUNDAMENTALS ==================== -->
+    <section class="section section-light" id="computing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Module 01 &bull; Week 1</span>
+          <h2>Computing Fundamentals</h2>
+          <p>
+            Simple, everyday explanations of how modern computers work &mdash; from physical parts
+            and AI accelerators to operating systems, files, cloud services, and the command line.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="concept-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+              </svg>
+            </div>
+            <h3>Computer Hardware</h3>
+            <p>
+              Hardware means the physical parts you can touch: motherboard, processor, memory,
+              storage drive, keyboard, screen, and battery.
+            </p>
+            <div class="example-box">
+              <strong>Example:</strong> Pressing a key sends an electrical signal to the CPU, which
+              tells the screen to draw that letter.
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 19v-3M10 19v-6M14 19v-9M18 19v-12"></path>
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              </svg>
+            </div>
+            <h3>RAM vs. Storage</h3>
+            <p>
+              <strong>RAM</strong> is fast, temporary working memory cleared when power turns off.
+              <strong>Storage</strong> (SSD/HDD) keeps files permanently.
+            </p>
+            <div class="example-box">
+              <strong>Analogy:</strong> RAM is your study desk while working; storage is the
+              bookshelf where notebooks stay overnight.
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"></path>
+              </svg>
+            </div>
+            <h3>Operating Systems</h3>
+            <p>
+              An operating system (Windows, Linux, macOS, Android) manages hardware, runs apps,
+              controls permissions, and organizes memory safely.
+            </p>
+            <div class="example-box">
+              <strong>Example:</strong> When a browser and music app run together, the OS shares
+              CPU time and audio output between them.
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>File Management</h3>
+            <p>
+              Organizing files into clear folders with descriptive names and extensions
+              (<code>.html</code>, <code>.py</code>, <code>.csv</code>) makes projects easy to
+              maintain, back up, and share on GitHub.
+            </p>
+            <div class="example-box">
+              <strong>Good habit:</strong> Prefer <code>sensor_analyzer.py</code> over
+              <code>final_v2_new(1).py</code>, and keep raw data in a <code>data/</code> folder.
+            </div>
+          </article>
+
+          <article class="concept-card span-2-desktop">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3>Local Computing vs. Cloud Computing</h3>
+            <div class="compare-grid">
+              <div class="compare-box">
+                <h4>Local Computing</h4>
+                <ul>
+                  <li>Runs directly on your laptop, phone, or edge device.</li>
+                  <li>Works offline and keeps files on your own drive.</li>
+                  <li>Low delay for everyday editing and small scripts.</li>
+                  <li><strong>Example:</strong> Running <code>sensor_analyzer.py</code> on your PC.</li>
+                </ul>
+              </div>
+              <div class="compare-box">
+                <h4>Cloud Computing</h4>
+                <ul>
+                  <li>Runs on remote servers accessed over the internet.</li>
+                  <li>Scales easily for team collaboration and large storage.</li>
+                  <li>Needs internet access and careful privacy settings.</li>
+                  <li><strong>Example:</strong> Pushing this project repo to GitHub.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- CPU, GPU, NPU Comparison Table -->
+        <div class="feature-panel">
+          <div class="panel-header">
+            <div>
+              <h3>CPU, GPU, and NPU Explained</h3>
+              <p>
+                Modern chips combine specialized processors so each task runs efficiently. This
+                table explains concepts only &mdash; no hardware benchmarks were executed.
+              </p>
+            </div>
+            <span class="badge-outline">Conceptual Guide</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Processor</th>
+                  <th>Full Name</th>
+                  <th>Strength</th>
+                  <th>Everyday Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>CPU</strong></td>
+                  <td>Central Processing Unit</td>
+                  <td>General-purpose logic, branching, and running the OS</td>
+                  <td>Opening folders, running Python scripts, handling web forms</td>
+                </tr>
+                <tr>
+                  <td><strong>GPU</strong></td>
+                  <td>Graphics Processing Unit</td>
+                  <td>Thousands of parallel calculations at once</td>
+                  <td>Rendering 3D games, video effects, and parallel math</td>
+                </tr>
+                <tr>
+                  <td><strong>NPU</strong></td>
+                  <td>Neural Processing Unit</td>
+                  <td>Specialized matrix math designed for efficient AI inference</td>
+                  <td>On-device voice cleanup, live captions, or camera framing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Command-Line Fundamentals Interactive Panel -->
+        <div class="feature-panel cli-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Command-Line Fundamentals</h3>
+              <p>
+                The command line lets you navigate folders and run scripts using short text
+                commands. Switch tabs to compare Windows PowerShell and Linux/macOS Bash.
+              </p>
+            </div>
+            <div class="toggle-group" role="tablist" aria-label="Operating system command set">
+              <button type="button" class="toggle-btn active" data-cli-tab="windows" role="tab" aria-selected="true">Windows PowerShell</button>
+              <button type="button" class="toggle-btn" data-cli-tab="unix" role="tab" aria-selected="false">Linux / macOS</button>
+            </div>
+          </div>
+
+          <div class="cli-grid" id="cliCommandsGrid">
+            <!-- Populated by js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. DIGITAL SAFETY SECTION ==================== -->
+    <section class="section section-dark" id="safety">
+      <div class="container">
+        <div class="section-header light-text">
+          <span class="section-kicker">Module 02 &bull; Week 1</span>
+          <h2>Digital Safety &amp; Responsible AI</h2>
+          <p>
+            Essential habits for protecting accounts, devices, privacy, and academic integrity in
+            an AI-enabled learning environment.
+          </p>
+        </div>
+
+        <div class="privacy-banner" role="note">
+          <span class="privacy-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </span>
+          <div>
+            <strong>Privacy Guarantee:</strong> This website contains <em>no</em> login forms and
+            <em>no</em> password input boxes. Never enter real passwords, API keys, or personal
+            information into demo sites or public repositories.
+          </div>
+        </div>
+
+        <div class="cards-grid cards-3 safety-cards">
+          <article class="dark-card">
+            <h3>Password &amp; Credential Safety</h3>
+            <p>
+              Use long, unique passphrases (12+ characters) for every important account. Store them
+              in a trusted password manager and never reuse passwords across sites.
+            </p>
+          </article>
+
+          <article class="dark-card">
+            <h3>Multi-Factor Authentication (MFA)</h3>
+            <p>
+              MFA adds a second proof step &mdash; such as an authenticator app code or hardware
+              passkey &mdash; so a leaked password alone cannot unlock your account.
+            </p>
+          </article>
+
+          <article class="dark-card">
+            <h3>Phishing Awareness</h3>
+            <p>
+              Phishing messages pretend to be banks, colleges, or tech support to rush you into
+              clicking bad links. Check the sender address, hover URLs, and verify independently.
+            </p>
+          </article>
+
+          <article class="dark-card">
+            <h3>Safe Software Installation</h3>
+            <p>
+              Install tools only from official websites or verified package stores. Keep your OS
+              and browser updated, and review permissions before clicking &ldquo;Allow&rdquo;.
+            </p>
+          </article>
+
+          <article class="dark-card">
+            <h3>Data Privacy</h3>
+            <p>
+              Collect only the data you truly need. Remove sensitive identifiers from CSVs and
+              avoid uploading private IDs, grades, or secret keys to public GitHub repos.
+            </p>
+          </article>
+
+          <article class="dark-card">
+            <h3>Responsible AI Usage</h3>
+            <p>
+              Verify AI-generated facts and code before trusting them. AI tools can assist
+              learning, but outputs can contain mistakes, bias, or outdated instructions.
+            </p>
+          </article>
+
+          <article class="dark-card span-3-desktop academic-card">
+            <div>
+              <h3>Academic Integrity</h3>
+              <p>
+                Be honest about your own work, experiments, and limitations. Cite documentation
+                and tools clearly, never fabricate benchmark scores or completed lab tasks, and
+                make sure you can explain every line of code you submit.
+              </p>
+            </div>
+            <div class="integrity-pill">Honest Learning &bull; No Fabricated Results</div>
+          </article>
+        </div>
+
+        <!-- Interactive Safety Mini-Labs -->
+        <div class="cards-grid cards-2 lab-pair">
+          <!-- Safe Pre-Built Password Pattern Explorer (ZERO password input fields) -->
+          <div class="dark-panel">
+            <h3>Interactive Example: Password Patterns</h3>
+            <p class="panel-sub">
+              Click a <strong>pre-built fictional example</strong> below to see what makes it weak
+              or strong. No text box is included so you never type a real password here.
+            </p>
+
+            <div class="example-btn-group" role="group" aria-label="Choose a sample password pattern">
+              <button type="button" class="sample-pill active" data-pw-sample="weak1">password123</button>
+              <button type="button" class="sample-pill" data-pw-sample="weak2">Rahul2026</button>
+              <button type="button" class="sample-pill" data-pw-sample="medium">Lab!Coffee48</button>
+              <button type="button" class="sample-pill" data-pw-sample="strong">mint-river-atlas-orbit-74!</button>
+            </div>
+
+            <div class="pw-result-box" id="pwResultBox">
+              <!-- Populated by js/app.js -->
+            </div>
+          </div>
+
+          <!-- Phishing Email Spot-the-Red-Flags Simulator -->
+          <div class="dark-panel">
+            <h3>Interactive Example: Spot Phishing Red Flags</h3>
+            <p class="panel-sub">
+              Click each highlighted clue inside this fictional message to inspect why it is
+              suspicious.
+            </p>
+
+            <div class="phish-email">
+              <div class="phish-row">
+                <strong>From:</strong>
+                <button type="button" class="flag-chip" data-flag="sender">
+                  security-alert@campuss-support-example.test
+                </button>
+              </div>
+              <div class="phish-row">
+                <strong>Subject:</strong>
+                <button type="button" class="flag-chip" data-flag="urgency">
+                  URGENT: Account suspended in 2 hours!
+                </button>
+              </div>
+              <p class="phish-body">
+                Dear Student, we detected unusual activity. Please
+                <button type="button" class="flag-chip" data-flag="link">
+                  verify your login at http://login-check.example.test
+                </button>
+                and reply with
+                <button type="button" class="flag-chip" data-flag="secret">
+                  your password and OTP code
+                </button>
+                immediately.
+              </p>
+            </div>
+
+            <div class="flag-explanation" id="flagExplanation">
+              Select any highlighted part above to learn why it is a red flag.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. NETWORKING FUNDAMENTALS ==================== -->
+    <section class="section section-light" id="networking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Module 03 &bull; Week 2</span>
+          <h2>Networking Fundamentals</h2>
+          <p>
+            Understand how browsers find websites, how ports direct traffic to the right app, and
+            how HTTPS keeps communication encrypted between client and server.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="concept-card">
+            <h3>IP Addresses</h3>
+            <p>
+              An IP address is a device&rsquo;s numeric address on a network. IPv4 uses four numbers
+              (like <code>192.0.2.10</code>, an example address); IPv6 uses longer hexadecimal
+              groups. <code>127.0.0.1</code> always points to your own computer (<em>localhost</em>).
+            </p>
+          </article>
+
+          <article class="concept-card">
+            <h3>DNS (Domain Name System)</h3>
+            <p>
+              DNS acts like the internet&rsquo;s phonebook. It translates easy-to-read domain names
+              (such as <code>example.edu</code>) into numeric IP addresses so your browser knows
+              where to send requests.
+            </p>
+          </article>
+
+          <article class="concept-card">
+            <h3>Client-Server Communication</h3>
+            <p>
+              Your browser (the <strong>client</strong>) sends a structured <strong>request</strong>
+              asking for a page or data. The remote computer (the <strong>server</strong>) processes
+              it and sends back a <strong>response</strong> with a status code like <code>200 OK</code>.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive Network Communication Diagram -->
+        <div class="feature-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Interactive Client&ndash;Server Communication Diagram</h3>
+              <p>
+                Click steps 1 through 5 to trace what happens when a student opens a secure educational
+                website (illustrative example using <code>example.edu</code> and documentation IP <code>192.0.2.10</code>).
+              </p>
+            </div>
+            <span class="badge-outline">SVG Walkthrough</span>
+          </div>
+
+          <div class="step-buttons" role="tablist" aria-label="Network flow steps">
+            <button type="button" class="step-btn active" data-net-step="1">1. URL Entered</button>
+            <button type="button" class="step-btn" data-net-step="2">2. DNS Lookup</button>
+            <button type="button" class="step-btn" data-net-step="3">3. DNS Reply</button>
+            <button type="button" class="step-btn" data-net-step="4">4. HTTPS Request</button>
+            <button type="button" class="step-btn" data-net-step="5">5. Server Response</button>
+          </div>
+
+          <div class="diagram-container">
+            <svg viewBox="0 0 900 260" class="network-svg" role="img" aria-label="Client to DNS resolver to Web server diagram">
+              <defs>
+                <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"></path>
+                </marker>
+                <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"></path>
+                </marker>
+              </defs>
+
+              <!-- Node: Client Browser -->
+              <g class="net-node" id="node-client">
+                <rect x="40" y="70" width="200" height="120" rx="14" fill="#0D1B32" stroke="#22C55E" stroke-width="2.5"></rect>
+                <text x="140" y="112" text-anchor="middle" fill="#22C55E" font-size="13" font-weight="700">CLIENT</text>
+                <text x="140" y="138" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">Student Browser</text>
+                <text x="140" y="162" text-anchor="middle" fill="#94A3B8" font-size="12">https://example.edu</text>
+              </g>
+
+              <!-- Node: DNS Resolver -->
+              <g class="net-node" id="node-dns">
+                <rect x="350" y="20" width="200" height="92" rx="14" fill="#0D1B32" stroke="#334155" stroke-width="2"></rect>
+                <text x="450" y="54" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="700">DNS RESOLVER</text>
+                <text x="450" y="78" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">Port 53</text>
+                <text x="450" y="98" text-anchor="middle" fill="#94A3B8" font-size="11">Name &rarr; IP Directory</text>
+              </g>
+
+              <!-- Node: Web Server -->
+              <g class="net-node" id="node-server">
+                <rect x="660" y="70" width="200" height="120" rx="14" fill="#0D1B32" stroke="#334155" stroke-width="2"></rect>
+                <text x="760" y="112" text-anchor="middle" fill="#22C55E" font-size="13" font-weight="700">WEB SERVER</text>
+                <text x="760" y="138" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">192.0.2.10 : 443</text>
+                <text x="760" y="162" text-anchor="middle" fill="#94A3B8" font-size="12">HTTPS (TLS Encrypted)</text>
+              </g>
+
+              <!-- Arrow: Step 2 Client -> DNS -->
+              <path id="edge-dns-req" d="M 240 100 Q 295 55 344 55" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrowBlue)"></path>
+              <text x="282" y="47" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">2. Lookup?</text>
+
+              <!-- Arrow: Step 3 DNS -> Client -->
+              <path id="edge-dns-res" d="M 348 86 Q 295 112 246 116" fill="none" stroke="#475569" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrowBlue)"></path>
+              <text x="305" y="124" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">3. 192.0.2.10</text>
+
+              <!-- Arrow: Step 4 Client -> Server -->
+              <path id="edge-http-req" d="M 244 156 L 652 156" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrowBlue)"></path>
+              <text x="450" y="148" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">4. GET /index.html (HTTPS Port 443)</text>
+
+              <!-- Arrow: Step 5 Server -> Client -->
+              <path id="edge-http-res" d="M 656 184 L 248 184" fill="none" stroke="#475569" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrowBlue)"></path>
+              <text x="450" y="206" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">5. 200 OK &bull; Encrypted HTML / CSS / JS</text>
+            </svg>
+          </div>
+
+          <div class="net-step-detail" id="netStepDetail">
+            <!-- Populated by js/app.js -->
+          </div>
+        </div>
+
+        <!-- Ports + HTTP vs HTTPS Side by Side -->
+        <div class="cards-grid cards-2">
+          <div class="feature-panel no-top-margin">
+            <h3>Common Network Ports</h3>
+            <p class="panel-sub">Ports act like numbered doors so one server can run multiple services.</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Port</th>
+                    <th>Protocol</th>
+                    <th>Typical Purpose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>22</code></td><td>SSH</td><td>Encrypted remote command line</td></tr>
+                  <tr><td><code>53</code></td><td>DNS</td><td>Translates domain names to IP addresses</td></tr>
+                  <tr><td><code>80</code></td><td>HTTP</td><td>Unencrypted web traffic</td></tr>
+                  <tr><td><code>443</code></td><td>HTTPS</td><td>Encrypted web traffic (TLS)</td></tr>
+                  <tr><td><code>8000</code></td><td>HTTP (Dev)</td><td>Common local Python test server port</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="feature-panel no-top-margin">
+            <h3>HTTP vs. HTTPS</h3>
+            <p class="panel-sub">Always prefer HTTPS for logins, forms, and public Wi-Fi browsing.</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Feature</th>
+                    <th>HTTP</th>
+                    <th>HTTPS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Default Port</strong></td>
+                    <td><code>80</code></td>
+                    <td><code>443</code></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Encryption</strong></td>
+                    <td>None (plain text)</td>
+                    <td>TLS encryption</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Certificate</strong></td>
+                    <td>Not verified</td>
+                    <td>Verified server identity</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Best Use</strong></td>
+                    <td>Local offline testing only</td>
+                    <td>Real websites &amp; safe browsing</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PYTHON AUTOMATION LAB ==================== -->
+    <section class="section section-dark" id="python-lab">
+      <div class="container">
+        <div class="section-header light-text">
+          <span class="section-kicker">Module 04 &bull; Week 3</span>
+          <h2>Python Automation Lab</h2>
+          <p>
+            A safe, standard-library Python script (<code>python_lab/sensor_analyzer.py</code>) that
+            reads <strong>simulated</strong> sensor CSV data and system logs, validates every line,
+            handles bad input without crashing, computes summary statistics, and exports a clean
+            report.
+          </p>
+        </div>
+
+        <div class="pipeline-strip" aria-label="Python automation pipeline">
+          <div class="pipe-step"><span>1</span>Read Sample File</div>
+          <div class="pipe-step"><span>2</span>Validate Every Row</div>
+          <div class="pipe-step"><span>3</span>Reject Errors Safely</div>
+          <div class="pipe-step"><span>4</span>Calculate Statistics</div>
+          <div class="pipe-step"><span>5</span>Display &amp; Export</div>
+        </div>
+
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title">Run Locally (Python 3.9+ &bull; Zero External Packages)</span>
+            <button type="button" class="copy-btn" data-copy="python python_lab/sensor_analyzer.py">Copy Command</button>
+          </div>
+          <pre><code># 1. Analyze simulated sensor CSV and system log files + export JSON/JS report
+python python_lab/sensor_analyzer.py
+
+# 2. Run automated unit tests (valid rows, invalid input, missing file handling)
+python -m unittest discover -s python_lab -v</code></pre>
+        </div>
+
+        <!-- Generated Python Report Output Viewer -->
+        <div class="dark-panel report-viewer">
+          <div class="panel-header">
+            <div>
+              <h3>Generated Python Output Preview</h3>
+              <p class="panel-sub" id="reportTimestampText">
+                Loaded from <code>output/analysis_report.js</code> (simulated sample data only).
+              </p>
+            </div>
+            <div class="toggle-group" role="tablist" aria-label="Python report view">
+              <button type="button" class="toggle-btn active" data-report-tab="sensor" role="tab" aria-selected="true">Sensor CSV Report</button>
+              <button type="button" class="toggle-btn" data-report-tab="logs" role="tab" aria-selected="false">System Log Report</button>
+            </div>
+          </div>
+
+          <div id="pythonReportContainer">
+            <!-- Populated by js/app.js using window.SNAPDRAGON_LAB_REPORT -->
+          </div>
+        </div>
+
+        <!-- Interactive Browser Validation Mirror -->
+        <div class="dark-panel playground-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Try Input Validation Live (Browser Mirror)</h3>
+              <p class="panel-sub">
+                Edit or break a line below to see the exact same validation rules run safely in your
+                browser (no server upload, no real hardware).
+              </p>
+            </div>
+            <div class="playground-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="validateCsvBtn">Validate Sample CSV</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="resetCsvBtn">Reset Sample</button>
+            </div>
+          </div>
+
+          <label for="csvPlaygroundInput" class="sr-only">Sample CSV input for validation testing</label>
+          <textarea id="csvPlaygroundInput" class="csv-textarea" rows="7" spellcheck="false"></textarea>
+          <div id="csvPlaygroundOutput" class="playground-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. LEARNING PROGRESS TRACKER ==================== -->
+    <section class="section section-light" id="progress">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">3-Week Challenge Log</span>
+          <h2>Learning Progress Tracker</h2>
+          <p>
+            Track your genuine milestones across Week 1, Week 2, and Week 3. Every item starts
+            <strong>unchecked</strong> until you complete it yourself. Progress saves only in your
+            local browser (<code>localStorage</code>).
+          </p>
+        </div>
+
+        <div class="feature-panel progress-summary-card">
+          <div class="progress-summary-top">
+            <div>
+              <h3 id="overallProgressTitle">0 of 15 Milestones Checked (0%)</h3>
+              <p class="panel-sub">Not fabricated &mdash; update these honestly as you progress through Challenge #81.</p>
+            </div>
+            <div class="progress-btn-row">
+              <button type="button" class="btn btn-primary-light btn-sm" id="exportProgressBtn">Export Summary (.txt)</button>
+              <button type="button" class="btn btn-outline-danger btn-sm" id="resetProgressBtn">Reset All</button>
+            </div>
+          </div>
+          <div class="overall-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0" id="overallProgressTrack">
+            <div class="overall-progress-fill" id="overallProgressFill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-3 tracker-grid" id="trackerGrid">
+          <!-- Populated dynamically by js/app.js with all exact Week 1, 2, 3 items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PROJECT DOCUMENTATION OVERVIEW ==================== -->
+    <section class="section section-subtle" id="docs">
+      <div class="container">
+        <div class="section-header compact">
+          <span class="section-kicker">GitHub-Ready Repository</span>
+          <h2>Included Project Documentation</h2>
+        </div>
+
+        <div class="cards-grid cards-4">
+          <div class="doc-card">
+            <code>README.md</code>
+            <p>Overview, objectives, folder structure, setup, Python script guide, limitations, and Git steps.</p>
+          </div>
+          <div class="doc-card">
+            <code>project_log.md</code>
+            <p>Honest 3-week challenge journal template ready for your actual dates and reflections.</p>
+          </div>
+          <div class="doc-card">
+            <code>requirements.txt</code>
+            <p>Confirms Python 3.9+ standard library only &mdash; zero extra pip packages required.</p>
+          </div>
+          <div class="doc-card">
+            <code>docs/week2_network_worksheet.md</code>
+            <p>Blank Week 2 worksheet for IP, DNS, port, and HTTPS observations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Snapdragon AI Lab &mdash; Challenge #81</strong>
+        <p>
+          Computing &amp; Digital Safety Learning Hub &bull; Domain 3: Emerging Technologies
+          (Qualcomm Build &amp; Present Challenge 2026).
+        </p>
+      </div>
+      <div class="footer-right">
+        <p>Built with HTML5, CSS3, JavaScript &amp; Python (Standard Library).</p>
+        <p class="muted">Educational sample data only &bull; No passwords collected &bull; No device benchmarking claimed.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Load real Python-generated report data safely (works over file:// and http://) -->
+  <script src="output/analysis_report.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
