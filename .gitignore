@@ -3,17 +3,38 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # Virtual environments
 .venv/
 venv/
 env/
+ENV/
 
-# Environment variables & local secrets (safety hygiene)
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment variables, credentials & local secrets (safety hygiene)
 .env
 .env.*
+*.env
 *.key
 *.pem
+*.p12
+*.pfx
+secrets.*
+credentials.*
+*token*
+*password*
+
+# Generated private / local quiz attempt outputs (keep real proofs sanitized in evidence/)
+assessments/results/*.json
+assessments/results/*.txt
 
 # Editor & OS files
 .vscode/
@@ -25,3 +46,5 @@ desktop.ini
 # Temporary log files
 *.tmp
 *.log
+*.bak
+*.swp
