@@ -2,6 +2,20 @@
 
 Educational web application and Python automation demonstration created for **Qualcomm's Snapdragon AI Lab Build & Present Challenge 2026 (Challenge #81)** under **Domain 3 – Emerging Technologies**.
 
+## Student & Week 1 Submission Details
+
+| Field | Details |
+| --- | --- |
+| **Student Name** | Sharniha S |
+| **Register Number** | 7376252AL214 |
+| **Department / Year / Section** | B.Tech Artificial Intelligence and Machine Learning, 2nd Year |
+| **Week Number** | 1 |
+| **Week Starting Date** | 20 December 2026 |
+| **Week Ending Date** | 26 December 2026 |
+| **Submission Date** | 28 December 2026 |
+
+See [`project_log.md`](project_log.md) for the recorded **Initial Assessment & Baseline Results** (factual environment checks, privacy scan, Python output validation, and `8/8` unit tests).
+
 ---
 
 ## Project Overview
