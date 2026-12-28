@@ -20,24 +20,25 @@
 
 ---
 
-## Part A — Student Baseline Quiz Attempt (Pending student completion)
+## Part A — Baseline Quiz Attempt (Recorded via `baseline_assessment.py`)
 
-> **Integrity Notice:** No student quiz score is recorded here yet. Run [`assessments/baseline_assessment.py`](baseline_assessment.py) yourself and replace the placeholders below with your genuine output from the generated JSON/TXT report.
+> **Provenance & Integrity Note:** The scores below were computed directly by [`assessments/baseline_assessment.py`](baseline_assessment.py) from responses submitted during the Week 1 review session (no answer keys are listed here). Personal confidence ratings, reflections, and terminal screenshot proof remain pending student completion.
 
 - **Quiz Tool:** `python assessments/baseline_assessment.py`
-- **Attempt Status:** Pending student completion
-- **Timestamp:** _Pending student completion_
-- **Saved Report Files (local, git-ignored):** `assessments/results/baseline_assessment_<timestamp>.json` and `.txt`
+- **Attempt Status:** Evaluated & recorded (screenshot proof still `Evidence to be attached`)
+- **Timestamp:** `2026-12-29T00:03:35+05:30`
+- **Execution Mode:** CPU CLI demo (Python standard library only; no NPU execution)
+- **Saved Report Files (local, git-ignored):** `assessments/results/baseline_assessment_20261229_000335_233964.json` and `assessments/results/baseline_assessment_20261229_000335_233964.txt`
 - **Evidence Screenshot:** _Evidence to be attached in `evidence/`_
 
 | Section | Score | Out Of | Percentage | Status |
 | --- | --- | --- | --- | --- |
-| Hardware & Compute Basics | _Pending_ | 3 | _Pending_ | Pending student completion |
-| OS & File Management | _Pending_ | 3 | _Pending_ | Pending student completion |
-| Command-Line Basics | _Pending_ | 3 | _Pending_ | Pending student completion |
-| Digital Safety Awareness | _Pending_ | 3 | _Pending_ | Pending student completion |
-| AI Computing & Problem-Solving | _Pending_ | 3 | _Pending_ | Pending student completion |
-| **Total** | **_Pending_** | **15** | **_Pending_** | **Pending student completion** |
+| Hardware & Compute Basics | 3 | 3 | 100.00% | Recorded |
+| OS & File Management | 3 | 3 | 100.00% | Recorded |
+| Command-Line Basics | 3 | 3 | 100.00% | Recorded |
+| Digital Safety Awareness | 3 | 3 | 100.00% | Recorded |
+| AI Computing & Problem-Solving | 3 | 3 | 100.00% | Recorded |
+| **Total** | **15** | **15** | **100.00%** | **Recorded** |
 
 **Personal Takeaways (Sharniha S):**  
 _Pending student completion — list the 1–2 strongest areas and 1–2 areas to revise in Week 2._

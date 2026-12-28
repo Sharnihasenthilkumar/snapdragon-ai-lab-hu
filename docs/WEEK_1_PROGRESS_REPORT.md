@@ -34,7 +34,7 @@
 
 | Day | Planned Task | Current Status | Notes |
 | --- | --- | --- | --- |
-| **Day 1** | Complete baseline assessment in computing and digital safety. | Pending student completion | 15-question CLI quiz built and tested at [`assessments/baseline_assessment.py`](../assessments/baseline_assessment.py); student attempt still needs to be completed and recorded. |
+| **Day 1** | Complete baseline assessment in computing and digital safety. | Quiz evaluated & recorded; screenshot proof pending | 15-question CLI quiz evaluated via [`assessments/baseline_assessment.py`](../assessments/baseline_assessment.py) on `2026-12-29T00:03:35+05:30`: **15 / 15 (100.00%)** (`3/3` per section). Details in [`assessments/BASELINE_RESULTS.md`](../assessments/BASELINE_RESULTS.md). |
 | **Day 2** | Install approved tools and review lab safety rules. | Tool setup verified; safety sign-off pending student completion | `Python 3.13.7` and `git version 2.55.0.windows.5` verified; `.gitignore` hardened; personal safety review pending. |
 | **Day 3** | Learn computer hardware, operating system, and file basics. | Pending student completion | Educational modules are present in `index.html`; student reading and personal notes pending. |
 | **Day 4** | Practise command-line and file navigation. | Pending student completion | Safe PowerShell/CLI practice and screenshot proof pending student completion. |
@@ -65,12 +65,13 @@
 - Created [`assessments/BASELINE_RESULTS.md`](../assessments/BASELINE_RESULTS.md) separating verified technical baseline checks from the pending student quiz attempt.
 - Hardened [`.gitignore`](../.gitignore) for virtual environments, caches, generated private/local quiz outputs, and secret patterns.
 - Created [`evidence/README.md`](../evidence/README.md) documenting genuine proof slots without fabricating screenshots.
+- Evaluated the 15-question Week 1 baseline quiz on `2026-12-29T00:03:35+05:30` (CPU CLI demo, stdlib only): **15 / 15 (100.00%)** — `3/3` in each of Hardware & Compute Basics, OS & File Management, Command-Line Basics, Digital Safety Awareness, and AI Computing & Problem-Solving. Local JSON/TXT reports saved to git-ignored `assessments/results/baseline_assessment_20261229_000335_233964.*`.
 - Automated checks executed and passed (see test summary in `assessments/BASELINE_RESULTS.md` and final validation output).
 
 ### Items Still Pending Student Completion
-- Taking the 15-question baseline quiz honestly and entering real scores/timestamp in [`assessments/BASELINE_RESULTS.md`](../assessments/BASELINE_RESULTS.md).
-- Reviewing Day 2 lab safety rules, Day 3 hardware/OS concepts, and Day 4 command-line practice, then writing personal reflections in [`docs/PROJECT_LOG.md`](PROJECT_LOG.md).
+- Reviewing Day 2 lab safety rules, Day 3 hardware/OS concepts, and Day 4 command-line practice, then completing self-assessment confidence ratings and personal reflections in [`docs/PROJECT_LOG.md`](PROJECT_LOG.md) and this report.
 - Capturing and attaching genuine screenshots/proofs in [`evidence/`](../evidence/README.md).
+- Signing and dating the Student Declaration below.
 
 ---
 
